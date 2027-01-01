@@ -98,9 +98,9 @@
 		<scope>test</scope>
 	</dependency>
 	<dependency>
-		<groupId>nu.validator</groupId>
+		<groupId>io.github.carlosame</groupId>
 		<artifactId>htmlparser</artifactId>
-		<version>1.4.16</version>
+		<version>1.5.1</version>
 		<scope>compile</scope>
 		<optional>false</optional>
 	</dependency>
